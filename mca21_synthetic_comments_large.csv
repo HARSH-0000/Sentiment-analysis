@@ -1,0 +1,201 @@
+Comment_ID,Draft_ID,Comment_Text,Sentiment_Label
+1,DRAFT2025-5,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+2,DRAFT2025-4,This amendment will burden small companies instead of helping them.,Negative
+3,DRAFT2025-3,The draft is clear but section 3 requires further clarification.,Neutral
+4,DRAFT2025-5,These changes are unnecessary and will increase compliance costs.,Negative
+5,DRAFT2025-3,This proposal will enhance corporate governance and accountability.,Positive
+6,DRAFT2025-3,This amendment will burden small companies instead of helping them.,Negative
+7,DRAFT2025-1,This amendment will burden small companies instead of helping them.,Negative
+8,DRAFT2025-2,I oppose the new penalty provisions as they are too harsh.,Negative
+9,DRAFT2025-4,This amendment will improve compliance and ease the process for small businesses.,Positive
+10,DRAFT2025-4,This amendment will burden small companies instead of helping them.,Negative
+11,DRAFT2025-5,This proposal will enhance corporate governance and accountability.,Positive
+12,DRAFT2025-1,The proposal ignores key challenges faced by micro enterprises.,Negative
+13,DRAFT2025-2,Implementation timelines need to be specified in more detail.,Neutral
+14,DRAFT2025-4,The amendment mentions digital filing but lacks details on authentication.,Neutral
+15,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+16,DRAFT2025-3,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+17,DRAFT2025-2,The language is acceptable but could be made simpler for wider understanding.,Neutral
+18,DRAFT2025-5,This amendment will improve compliance and ease the process for small businesses.,Positive
+19,DRAFT2025-1,The draft lacks clarity and will confuse stakeholders.,Negative
+20,DRAFT2025-3,This amendment will burden small companies instead of helping them.,Negative
+21,DRAFT2025-5,I strongly support these changes as they will bring transparency and efficiency.,Positive
+22,DRAFT2025-2,The draft provides clear guidance and will reduce regulatory burden.,Positive
+23,DRAFT2025-1,The draft lacks clarity and will confuse stakeholders.,Negative
+24,DRAFT2025-3,The amendment mentions digital filing but lacks details on authentication.,Neutral
+25,DRAFT2025-2,The proposal ignores key challenges faced by micro enterprises.,Negative
+26,DRAFT2025-4,I oppose the new penalty provisions as they are too harsh.,Negative
+27,DRAFT2025-3,The draft is clear but section 3 requires further clarification.,Neutral
+28,DRAFT2025-3,This amendment will improve compliance and ease the process for small businesses.,Positive
+29,DRAFT2025-5,The amendment mentions digital filing but lacks details on authentication.,Neutral
+30,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+31,DRAFT2025-1,The language is acceptable but could be made simpler for wider understanding.,Neutral
+32,DRAFT2025-3,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+33,DRAFT2025-1,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+34,DRAFT2025-2,This amendment will improve compliance and ease the process for small businesses.,Positive
+35,DRAFT2025-4,Implementation timelines need to be specified in more detail.,Neutral
+36,DRAFT2025-2,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+37,DRAFT2025-3,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+38,DRAFT2025-2,The amendment mentions digital filing but lacks details on authentication.,Neutral
+39,DRAFT2025-3,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+40,DRAFT2025-4,The draft lacks clarity and will confuse stakeholders.,Negative
+41,DRAFT2025-5,I oppose the new penalty provisions as they are too harsh.,Negative
+42,DRAFT2025-4,These changes are unnecessary and will increase compliance costs.,Negative
+43,DRAFT2025-5,The proposal ignores key challenges faced by micro enterprises.,Negative
+44,DRAFT2025-4,I oppose the new penalty provisions as they are too harsh.,Negative
+45,DRAFT2025-1,This proposal will enhance corporate governance and accountability.,Positive
+46,DRAFT2025-1,The amendment mentions digital filing but lacks details on authentication.,Neutral
+47,DRAFT2025-4,The language is acceptable but could be made simpler for wider understanding.,Neutral
+48,DRAFT2025-1,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+49,DRAFT2025-3,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+50,DRAFT2025-1,These changes are unnecessary and will increase compliance costs.,Negative
+51,DRAFT2025-4,These changes are unnecessary and will increase compliance costs.,Negative
+52,DRAFT2025-4,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+53,DRAFT2025-2,The draft is clear but section 3 requires further clarification.,Neutral
+54,DRAFT2025-4,The draft lacks clarity and will confuse stakeholders.,Negative
+55,DRAFT2025-1,The draft lacks clarity and will confuse stakeholders.,Negative
+56,DRAFT2025-5,The draft lacks clarity and will confuse stakeholders.,Negative
+57,DRAFT2025-4,This proposal will enhance corporate governance and accountability.,Positive
+58,DRAFT2025-1,The language is acceptable but could be made simpler for wider understanding.,Neutral
+59,DRAFT2025-2,I strongly support these changes as they will bring transparency and efficiency.,Positive
+60,DRAFT2025-4,I oppose the new penalty provisions as they are too harsh.,Negative
+61,DRAFT2025-4,The amendment will streamline digital filings and help startups.,Positive
+62,DRAFT2025-2,The draft provides clear guidance and will reduce regulatory burden.,Positive
+63,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+64,DRAFT2025-2,The amendment will streamline digital filings and help startups.,Positive
+65,DRAFT2025-5,The amendment will streamline digital filings and help startups.,Positive
+66,DRAFT2025-5,I oppose the new penalty provisions as they are too harsh.,Negative
+67,DRAFT2025-4,The draft is clear but section 3 requires further clarification.,Neutral
+68,DRAFT2025-3,This proposal will enhance corporate governance and accountability.,Positive
+69,DRAFT2025-5,This amendment will improve compliance and ease the process for small businesses.,Positive
+70,DRAFT2025-3,The amendment will streamline digital filings and help startups.,Positive
+71,DRAFT2025-1,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+72,DRAFT2025-4,This proposal will enhance corporate governance and accountability.,Positive
+73,DRAFT2025-3,These changes are unnecessary and will increase compliance costs.,Negative
+74,DRAFT2025-2,This amendment will burden small companies instead of helping them.,Negative
+75,DRAFT2025-2,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+76,DRAFT2025-5,I strongly support these changes as they will bring transparency and efficiency.,Positive
+77,DRAFT2025-3,The draft is clear but section 3 requires further clarification.,Neutral
+78,DRAFT2025-2,The draft lacks clarity and will confuse stakeholders.,Negative
+79,DRAFT2025-3,These changes are unnecessary and will increase compliance costs.,Negative
+80,DRAFT2025-5,The draft provides clear guidance and will reduce regulatory burden.,Positive
+81,DRAFT2025-5,Implementation timelines need to be specified in more detail.,Neutral
+82,DRAFT2025-4,This amendment will burden small companies instead of helping them.,Negative
+83,DRAFT2025-3,The draft is clear but section 3 requires further clarification.,Neutral
+84,DRAFT2025-2,The amendment mentions digital filing but lacks details on authentication.,Neutral
+85,DRAFT2025-1,The draft lacks clarity and will confuse stakeholders.,Negative
+86,DRAFT2025-3,The amendment mentions digital filing but lacks details on authentication.,Neutral
+87,DRAFT2025-2,I oppose the new penalty provisions as they are too harsh.,Negative
+88,DRAFT2025-3,This proposal will enhance corporate governance and accountability.,Positive
+89,DRAFT2025-5,This amendment will burden small companies instead of helping them.,Negative
+90,DRAFT2025-2,The proposal ignores key challenges faced by micro enterprises.,Negative
+91,DRAFT2025-1,The amendment mentions digital filing but lacks details on authentication.,Neutral
+92,DRAFT2025-2,The draft provides clear guidance and will reduce regulatory burden.,Positive
+93,DRAFT2025-2,The draft provides clear guidance and will reduce regulatory burden.,Positive
+94,DRAFT2025-5,The draft provides clear guidance and will reduce regulatory burden.,Positive
+95,DRAFT2025-2,I strongly support these changes as they will bring transparency and efficiency.,Positive
+96,DRAFT2025-3,The amendment will streamline digital filings and help startups.,Positive
+97,DRAFT2025-5,The amendment will streamline digital filings and help startups.,Positive
+98,DRAFT2025-3,The proposal ignores key challenges faced by micro enterprises.,Negative
+99,DRAFT2025-2,This amendment will burden small companies instead of helping them.,Negative
+100,DRAFT2025-4,This proposal will enhance corporate governance and accountability.,Positive
+101,DRAFT2025-2,This proposal will enhance corporate governance and accountability.,Positive
+102,DRAFT2025-1,The draft provides clear guidance and will reduce regulatory burden.,Positive
+103,DRAFT2025-2,The proposal ignores key challenges faced by micro enterprises.,Negative
+104,DRAFT2025-3,Implementation timelines need to be specified in more detail.,Neutral
+105,DRAFT2025-5,This amendment will improve compliance and ease the process for small businesses.,Positive
+106,DRAFT2025-1,The draft lacks clarity and will confuse stakeholders.,Negative
+107,DRAFT2025-5,This amendment will improve compliance and ease the process for small businesses.,Positive
+108,DRAFT2025-3,This proposal will enhance corporate governance and accountability.,Positive
+109,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+110,DRAFT2025-5,The amendment will streamline digital filings and help startups.,Positive
+111,DRAFT2025-1,Implementation timelines need to be specified in more detail.,Neutral
+112,DRAFT2025-2,This proposal will enhance corporate governance and accountability.,Positive
+113,DRAFT2025-5,The proposal ignores key challenges faced by micro enterprises.,Negative
+114,DRAFT2025-5,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+115,DRAFT2025-2,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+116,DRAFT2025-1,The draft lacks clarity and will confuse stakeholders.,Negative
+117,DRAFT2025-2,Implementation timelines need to be specified in more detail.,Neutral
+118,DRAFT2025-4,The language is acceptable but could be made simpler for wider understanding.,Neutral
+119,DRAFT2025-5,This amendment will improve compliance and ease the process for small businesses.,Positive
+120,DRAFT2025-4,Implementation timelines need to be specified in more detail.,Neutral
+121,DRAFT2025-2,I strongly support these changes as they will bring transparency and efficiency.,Positive
+122,DRAFT2025-4,The draft is clear but section 3 requires further clarification.,Neutral
+123,DRAFT2025-4,These changes are unnecessary and will increase compliance costs.,Negative
+124,DRAFT2025-2,The draft lacks clarity and will confuse stakeholders.,Negative
+125,DRAFT2025-1,The language is acceptable but could be made simpler for wider understanding.,Neutral
+126,DRAFT2025-3,These changes are unnecessary and will increase compliance costs.,Negative
+127,DRAFT2025-5,This amendment will burden small companies instead of helping them.,Negative
+128,DRAFT2025-3,The proposal ignores key challenges faced by micro enterprises.,Negative
+129,DRAFT2025-2,The language is acceptable but could be made simpler for wider understanding.,Neutral
+130,DRAFT2025-3,I oppose the new penalty provisions as they are too harsh.,Negative
+131,DRAFT2025-5,The draft lacks clarity and will confuse stakeholders.,Negative
+132,DRAFT2025-3,The language is acceptable but could be made simpler for wider understanding.,Neutral
+133,DRAFT2025-1,I strongly support these changes as they will bring transparency and efficiency.,Positive
+134,DRAFT2025-5,The language is acceptable but could be made simpler for wider understanding.,Neutral
+135,DRAFT2025-5,The draft lacks clarity and will confuse stakeholders.,Negative
+136,DRAFT2025-2,This amendment will burden small companies instead of helping them.,Negative
+137,DRAFT2025-1,The draft provides clear guidance and will reduce regulatory burden.,Positive
+138,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+139,DRAFT2025-1,The language is acceptable but could be made simpler for wider understanding.,Neutral
+140,DRAFT2025-4,The language is acceptable but could be made simpler for wider understanding.,Neutral
+141,DRAFT2025-2,The draft provides clear guidance and will reduce regulatory burden.,Positive
+142,DRAFT2025-4,The draft is clear but section 3 requires further clarification.,Neutral
+143,DRAFT2025-3,This amendment will improve compliance and ease the process for small businesses.,Positive
+144,DRAFT2025-3,The amendment mentions digital filing but lacks details on authentication.,Neutral
+145,DRAFT2025-3,The draft provides clear guidance and will reduce regulatory burden.,Positive
+146,DRAFT2025-1,This amendment will burden small companies instead of helping them.,Negative
+147,DRAFT2025-2,These changes are unnecessary and will increase compliance costs.,Negative
+148,DRAFT2025-4,This proposal will enhance corporate governance and accountability.,Positive
+149,DRAFT2025-1,This proposal will enhance corporate governance and accountability.,Positive
+150,DRAFT2025-1,The proposal ignores key challenges faced by micro enterprises.,Negative
+151,DRAFT2025-4,The draft lacks clarity and will confuse stakeholders.,Negative
+152,DRAFT2025-3,I strongly support these changes as they will bring transparency and efficiency.,Positive
+153,DRAFT2025-3,This amendment will improve compliance and ease the process for small businesses.,Positive
+154,DRAFT2025-4,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+155,DRAFT2025-2,I oppose the new penalty provisions as they are too harsh.,Negative
+156,DRAFT2025-1,I strongly support these changes as they will bring transparency and efficiency.,Positive
+157,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+158,DRAFT2025-2,These changes are unnecessary and will increase compliance costs.,Negative
+159,DRAFT2025-5,This amendment will improve compliance and ease the process for small businesses.,Positive
+160,DRAFT2025-1,The draft provides clear guidance and will reduce regulatory burden.,Positive
+161,DRAFT2025-4,The proposal ignores key challenges faced by micro enterprises.,Negative
+162,DRAFT2025-5,The language is acceptable but could be made simpler for wider understanding.,Neutral
+163,DRAFT2025-1,These changes are unnecessary and will increase compliance costs.,Negative
+164,DRAFT2025-3,These changes are unnecessary and will increase compliance costs.,Negative
+165,DRAFT2025-5,Implementation timelines need to be specified in more detail.,Neutral
+166,DRAFT2025-4,The proposal ignores key challenges faced by micro enterprises.,Negative
+167,DRAFT2025-4,Implementation timelines need to be specified in more detail.,Neutral
+168,DRAFT2025-5,The draft is clear but section 3 requires further clarification.,Neutral
+169,DRAFT2025-1,These changes are unnecessary and will increase compliance costs.,Negative
+170,DRAFT2025-3,I oppose the new penalty provisions as they are too harsh.,Negative
+171,DRAFT2025-1,These changes are unnecessary and will increase compliance costs.,Negative
+172,DRAFT2025-2,The language is acceptable but could be made simpler for wider understanding.,Neutral
+173,DRAFT2025-1,These changes are unnecessary and will increase compliance costs.,Negative
+174,DRAFT2025-3,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+175,DRAFT2025-5,The language is acceptable but could be made simpler for wider understanding.,Neutral
+176,DRAFT2025-2,The language is acceptable but could be made simpler for wider understanding.,Neutral
+177,DRAFT2025-1,The amendment will streamline digital filings and help startups.,Positive
+178,DRAFT2025-1,The amendment will streamline digital filings and help startups.,Positive
+179,DRAFT2025-3,This amendment will burden small companies instead of helping them.,Negative
+180,DRAFT2025-1,This amendment will burden small companies instead of helping them.,Negative
+181,DRAFT2025-4,This amendment will burden small companies instead of helping them.,Negative
+182,DRAFT2025-4,The proposal ignores key challenges faced by micro enterprises.,Negative
+183,DRAFT2025-2,I strongly support these changes as they will bring transparency and efficiency.,Positive
+184,DRAFT2025-5,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+185,DRAFT2025-4,The amendment mentions digital filing but lacks details on authentication.,Neutral
+186,DRAFT2025-4,The amendment mentions digital filing but lacks details on authentication.,Neutral
+187,DRAFT2025-1,Implementation timelines need to be specified in more detail.,Neutral
+188,DRAFT2025-2,The amendment will streamline digital filings and help startups.,Positive
+189,DRAFT2025-5,I oppose the new penalty provisions as they are too harsh.,Negative
+190,DRAFT2025-1,The draft provides clear guidance and will reduce regulatory burden.,Positive
+191,DRAFT2025-5,The language is acceptable but could be made simpler for wider understanding.,Neutral
+192,DRAFT2025-4,I oppose the new penalty provisions as they are too harsh.,Negative
+193,DRAFT2025-2,This proposal will enhance corporate governance and accountability.,Positive
+194,DRAFT2025-3,Implementation timelines need to be specified in more detail.,Neutral
+195,DRAFT2025-1,This amendment will burden small companies instead of helping them.,Negative
+196,DRAFT2025-3,The amendment will streamline digital filings and help startups.,Positive
+197,DRAFT2025-1,The draft is clear but section 3 requires further clarification.,Neutral
+198,DRAFT2025-3,This amendment will burden small companies instead of helping them.,Negative
+199,DRAFT2025-1,The amendment mentions digital filing but lacks details on authentication.,Neutral
+200,DRAFT2025-4,This proposal will enhance corporate governance and accountability.,Positive
