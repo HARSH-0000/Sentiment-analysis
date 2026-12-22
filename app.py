@@ -1,4 +1,4 @@
-
+import os
 import streamlit as st
 import pandas as pd
 import seaborn as sns
@@ -18,18 +18,7 @@ def load_data(path):
 df = load_data("mca21_synthetic_comments_large.csv")
 left, right = st.columns([2,3])
 
-with left:# ...existing code...
-st.subheader("Word cloud")
-comment_texts = [t for t in subset["Comment_Text"].tolist() if isinstance(t, str) and t.strip()]
-if comment_texts:
-    make_wordcloud(comment_texts, out_path="wc.png")
-    try:
-        st.image("wc.png")
-    except Exception:
-        st.warning("Word cloud image could not be loaded.")
-else:
-    st.info("No comments available for this draft to generate a word cloud.")
-# ...existing code...
+with left:
     st.subheader("Sentiment distribution")
     fig, ax = plt.subplots()
     sns.countplot(x="Sentiment_Label", data=df, ax=ax)
@@ -41,8 +30,9 @@ else:
     st.write(f"{len(subset)} comments for {draft}")
 
     st.subheader("Word cloud")
-    if subset["Comment_Text"].tolist():
-        make_wordcloud(subset["Comment_Text"].tolist(), out_path="wc.png")
+    comment_texts = [t for t in subset["Comment_Text"].tolist() if isinstance(t, str) and t.strip()]
+    if comment_texts:
+        make_wordcloud(comment_texts, out_path="wc.png")
         st.image("wc.png")
     else:
         st.info("No comments available for this draft to generate a word cloud.")
@@ -63,6 +53,9 @@ with right:
     # Optional: point to your fine-tuned directory
     model_dir = st.text_input("Model path (fine-tuned)", "model_indicbert_sentiment")
     if st.button("Run prediction"):
+        if not os.path.isdir(model_dir):
+            st.error(f"No fine-tuned model at '{model_dir}'. Run train_transformer.py first.")
+            st.stop()
         tok = AutoTokenizer.from_pretrained(model_dir)
         mdl = AutoModelForSequenceClassification.from_pretrained(model_dir)
         inputs = tok(sample["Comment_Text"], return_tensors="pt", truncation=True)

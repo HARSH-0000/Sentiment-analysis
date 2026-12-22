@@ -18,7 +18,7 @@ ds = DatasetDict({
     "test":  Dataset.from_pandas(te_df[["Comment_Text","label"]].rename(columns={"Comment_Text":"text"}), preserve_index=False),
 })
 
-tok = AutoTokenizer.from_pretrained("bert_based_uncased")
+tok = AutoTokenizer.from_pretrained(model_name)
 ds = ds.map(lambda b: tok(b["text"], truncation=True), batched=True)
 collator = DataCollatorWithPadding(tokenizer=tok)
 
@@ -35,7 +35,7 @@ def compute_metrics(eval_pred):
 
 args = TrainingArguments(
     output_dir="out_indicbert_sentiment",
-    evaluation_strategy="epoch",
+    eval_strategy="epoch",
     save_strategy="epoch",
     learning_rate=3e-5,
     num_train_epochs=5,
@@ -49,7 +49,7 @@ args = TrainingArguments(
 trainer = Trainer(
     model=m, args=args,
     train_dataset=ds["train"], eval_dataset=ds["test"],
-    tokenizer=tok, data_collator=collator, compute_metrics=compute_metrics
+    processing_class=tok, data_collator=collator, compute_metrics=compute_metrics
 )
 trainer.train(); trainer.evaluate()
 trainer.save_model("model_indicbert_sentiment"); tok.save_pretrained("model_indicbert_sentiment")

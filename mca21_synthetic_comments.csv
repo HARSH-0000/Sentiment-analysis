@@ -1,0 +1,11 @@
+Comment_ID,Draft_ID,Comment_Text,Sentiment_Label
+1,DRAFT2025-5,The draft is balanced but needs more guidance on enforcement mechanisms.,Neutral
+2,DRAFT2025-4,This amendment will burden small companies instead of helping them.,Negative
+3,DRAFT2025-3,The draft is clear but section 3 requires further clarification.,Neutral
+4,DRAFT2025-5,These changes are unnecessary and will increase compliance costs.,Negative
+5,DRAFT2025-3,This proposal will enhance corporate governance and accountability.,Positive
+6,DRAFT2025-3,This amendment will burden small companies instead of helping them.,Negative
+7,DRAFT2025-1,This amendment will burden small companies instead of helping them.,Negative
+8,DRAFT2025-2,I oppose the new penalty provisions as they are too harsh.,Negative
+9,DRAFT2025-4,This amendment will improve compliance and ease the process for small businesses.,Positive
+10,DRAFT2025-4,This amendment will burden small companies instead of helping them.,Negative

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+model_indicbert_sentiment/
+out_indicbert_sentiment/
+wc.png
